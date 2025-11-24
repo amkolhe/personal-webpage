@@ -1,3 +1,11 @@
+amkolhe/public/
+amkolhe/resources/_gen/
+.hugo_build.lock
+
+hugo.exe
+hugo.darwin
+hugo.linux
+
 # Logs
 logs
 *.log

@@ -1,0 +1,4 @@
+baseURL = 'https://amkolhe.github.io/'
+languageCode = 'en-us'
+title = 'Aryaman Kolhe'
+theme = "hugo-book"
