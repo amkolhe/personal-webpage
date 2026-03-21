@@ -1,0 +1,18 @@
+.profile-container {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.profile-img {
+  width: 200px;
+  border-radius: 5%;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .profile-container {
+    flex-direction: column;
+    align-items: flex-start; /* optional */
+  }
+}

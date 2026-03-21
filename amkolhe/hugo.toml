@@ -2,3 +2,15 @@ baseURL = 'https://amkolhe.github.io/'
 languageCode = 'en-us'
 title = 'Aryaman Kolhe'
 theme = "hugo-book"
+
+[params]
+  BookTheme        = "auto"      # light / dark / auto
+  BookToC          = true        # show table of contents
+  BookSectionPager = false       # hide prev/next on home
+  BookSearch       = true
+
+  # Hide the left sidebar on the home page (optional)
+  BookMenuBundle   = "menu"
+
+[markup.goldmark.renderer]
+  unsafe = true
