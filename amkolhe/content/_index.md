@@ -3,6 +3,7 @@ title: "Aryaman Kolhe"
 type: "docs"
 ---
 
+<br>
 
 <div class="profile-container">
   <img src="/images/profile.jpg" alt="Photo" class="profile-img" />
@@ -13,16 +14,6 @@ type: "docs"
   </div>
 </div>
 
-<!-- <div style="display: flex; align-items: center; gap: 2rem;">
-<img src="/images/profile.jpg" alt="Photo" width="200" style="border-radius: 5%;" />
-<div>
-
-#### Hi there! I'm Aryaman 👋
-Thanks for dropping by. I am currently a Master's student at IIIT Hyderabad. My current interests are quantum (safe) cryptography and quantum error correction.
-</div>
-</div> -->
-
-
 ### 🔭 Publications and Preprints
 
 <ol>
@@ -31,14 +22,26 @@ Thanks for dropping by. I am currently a Master's student at IIIT Hyderabad. My 
 **On Quantum Computation Using Bias-Preserving Gates**  
 Debadrito Roy, Aryaman Manish Kolhe, V. Lalitha, Navin Kashyap  
 *Poster at QIP 2026*  
-\[[arXiv](https://arxiv.org/abs/2510.07532)\]
+[<a href="https://arxiv.org/abs/2510.07532" target="_blank" rel="noopener noreferrer">
+arXiv
+</a>]
+[
+<a href="https://drive.google.com/file/d/1NxYK1TXEKRaAGF2VXrdNxkGgKMtZIHDB/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+Poster
+</a>]
 </li>
 <li>
 
 **On the Efficacy of the Peeling Decoder for the Quantum Expander Code**  
 Jefrin Sharmitha Prabhu*, Abhinav Vaishya*, Shobhit Bhatnagar, Aryaman Manish Kolhe, V. Lalitha, P. Vijay Kumar  
 *2025 IEEE International Symposium on Information Theory (ISIT)*, pp. 1–6, IEEE, 2025  
-\[[arXiv](https://arxiv.org/abs/2504.21845)\] \[[IEEE](https://ieeexplore.ieee.org/abstract/document/11195550)\]
+[<a href="https://arxiv.org/abs/2504.21845" target="_blank" rel="noopener noreferrer">
+arXiv
+</a>]
+[
+<a href="https://ieeexplore.ieee.org/abstract/document/11195550" target="_blank" rel="noopener noreferrer">
+IEEE
+</a>]
 </li>
 </ol>
 
@@ -55,22 +58,24 @@ Jefrin Sharmitha Prabhu*, Abhinav Vaishya*, Shobhit Bhatnagar, Aryaman Manish Ko
 <a href="https://github.com/Chasmiccoder" target="_blank" rel="noopener noreferrer">
   🐙 GitHub ↗
 </a>
-
-<br>
-<br>
-
+ · 
 <a href="mailto:aryaman.kolhe@research.iiit.ac.in">
   📧 Email
 </a>
- · 
-<a href="https://www.linkedin.com/in/aryamankolhe/" target="_blank" rel="noopener noreferrer">
+
+<br>
+
+<details>
+  <summary style="font-size: 0.8rem;">More links</summary>
+<a href="https://www.linkedin.com/in/aryamankolhe/" target="_blank" rel="noopener noreferrer" style="font-size: 0.8rem;">
   💼 LinkedIn ↗
 </a>
  · 
-<a href="https://x.com/AryamanKolhe" target="_blank" rel="noopener noreferrer">
+<a href="https://x.com/AryamanKolhe" target="_blank" rel="noopener noreferrer" style="font-size: 0.8rem;">
   🐦 X ↗
 </a>
-
-
-
-
+ · 
+<a href="https://chasmiccoder.medium.com/" target="_blank" rel="noopener noreferrer" style="font-size: 0.8rem;">
+  ✍️ Medium ↗
+</a>
+</details>

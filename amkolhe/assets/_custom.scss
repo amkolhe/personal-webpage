@@ -13,6 +13,7 @@
 @media (max-width: 768px) {
   .profile-container {
     flex-direction: column;
-    align-items: flex-start; /* optional */
+    align-items: center;
+    text-align: center;
   }
 }
