@@ -6,7 +6,7 @@ weight: -3
 
 ## A few words for Lily the Wanderer
 
-On the night of 11th April 2024, we got a call from a friend, who said, “Lily... Lily has died.” Initially, we did not process what this meant, as Lily, one of the dogs of our campus was barely 6 years old. It turns out that the news was indeed true, and I will have to continue the rest of college without my favorite dog on campus. We got to know that she was trying to escape an attack from another dog and got seriously injured after taking a fall from one of the buildings. Many dogs have passed away over the semesters, but this time it felt too sudden, which is why we thought of putting up this post as a memory of the all-adored and forever-wandering - Lily.
+On the night of 11th April 2024, I got a call from a friend, who said, “Lily... Lily has died.” Initially, I did not process what this meant, as Lily, one of the dogs of our campus was barely 6 years old. It turns out that the news was indeed true, and I will have to continue the rest of college without my favorite dog on campus. We got to know that she was trying to escape an attack from another dog and got seriously injured after taking a fall from one of the buildings. Many dogs have passed away over the semesters, but this time it felt too sudden, which is why I thought of putting up this post as a memory of the all-adored and forever-wandering - Lily.
 
 <div class="profile-container" style="display: flex; align-items: center; justify-content: center;">
   <img src="/images/lily.jpg" alt="Photo" style="border-radius: 5%; width: 50%;"/>

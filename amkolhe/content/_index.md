@@ -10,7 +10,7 @@ type: "docs"
   <div>
     <h4>Hi there! I'm Aryaman 👋</h4>
     <p>Thanks for dropping by. I am currently a Master's student at IIIT Hyderabad. My current interests are quantum (safe) cryptography and quantum error correction.
-</p>
+    </p>
   </div>
 </div>
 
@@ -34,7 +34,7 @@ Poster
 
 **On the Efficacy of the Peeling Decoder for the Quantum Expander Code**  
 Jefrin Sharmitha Prabhu*, Abhinav Vaishya*, Shobhit Bhatnagar, Aryaman Manish Kolhe, V. Lalitha, P. Vijay Kumar  
-*2025 IEEE International Symposium on Information Theory (ISIT)*, pp. 1–6, IEEE, 2025  
+*2025 IEEE International Symposium on Information Theory (ISIT), pp. 1–6, IEEE, 2025*  
 [<a href="https://arxiv.org/abs/2504.21845" target="_blank" rel="noopener noreferrer">
 arXiv
 </a>]
