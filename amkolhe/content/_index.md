@@ -9,7 +9,10 @@ type: "docs"
   <img src="/images/profile.jpg" alt="Photo" class="profile-img" />
   <div>
     <h4>Hi there! I'm Aryaman 👋</h4>
-    <p>Thanks for dropping by. I am currently a Master's student at IIIT Hyderabad. My current interests are quantum (safe) cryptography and quantum error correction.
+    <p>Thanks for dropping by. I am currently a final year Master's student at IIIT Hyderabad.
+    </p>
+    <p>
+    I am unconditionally interested in quantum computing and (quantum) cryptography.
     </p>
   </div>
 </div>
@@ -17,6 +20,15 @@ type: "docs"
 ### 🔭 Publications and Preprints
 
 <ol>
+<li>
+
+**Techniques for Analysing Device Independent 2-Party Protocols**  
+Atul Singh Arora, Aryaman Manish Kolhe, Dominik Leichtle, Rishikesh Singh  
+*Upcoming Preprint*  
+[<a href="" target="_blank" rel="noopener noreferrer">
+Coming Soon!
+</a>]
+</li>
 <li>
 
 **On Quantum Computation Using Bias-Preserving Gates**  
@@ -45,6 +57,8 @@ IEEE
 </li>
 </ol>
 
+<br>
+
 ### 🔗 Links
 
 <a href="https://scholar.google.com/citations?user=GZWEX6QAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
@@ -55,15 +69,18 @@ IEEE
   🧬 Orcid ↗
 </a>
  · 
-<a href="https://github.com/Chasmiccoder" target="_blank" rel="noopener noreferrer">
+<!-- <a href="https://github.com/Chasmiccoder" target="_blank" rel="noopener noreferrer">
   🐙 GitHub ↗
+</a> -->
+<a href="https://chasmiccoder.medium.com/" target="_blank" rel="noopener noreferrer">
+  ✍️ Medium ↗
 </a>
  · 
 <a href="mailto:aryaman.kolhe@research.iiit.ac.in">
   📧 Email
 </a>
 
-<br>
+<!-- <br>
 
 <details>
   <summary style="font-size: 0.8rem;">More links</summary>
@@ -78,4 +95,4 @@ IEEE
 <a href="https://chasmiccoder.medium.com/" target="_blank" rel="noopener noreferrer" style="font-size: 0.8rem;">
   ✍️ Medium ↗
 </a>
-</details>
+</details> -->
