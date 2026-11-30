@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Aryaman Kolhe</title>
+		<link>https://amkolhe.github.io/</link>
+		<description>Recent content on Aryaman Kolhe</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="https://amkolhe.github.io/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Lily the Wanderer</title>
+				<link>https://amkolhe.github.io/docs/personal/lily/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://amkolhe.github.io/docs/personal/lily/</guid>
+				<description>&lt;h2 id=&#34;a-few-words-for-lily-the-wanderer&#34;&gt;A few words for Lily the Wanderer&lt;a class=&#34;anchor&#34; href=&#34;#a-few-words-for-lily-the-wanderer&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;On the night of 11th April 2024, I got a call from a friend, who said, “Lily&amp;hellip; Lily has died.” Initially, I did not process what this meant, as Lily, one of the dogs of our campus was barely 6 years old. It turns out that the news was indeed true, and I will have to continue the rest of college without my favorite dog on campus. We got to know that she was trying to escape an attack from another dog and got seriously injured after taking a fall from one of the buildings. Many dogs have passed away over the semesters, but this time it felt too sudden, which is why I thought of putting up this post as a memory of the all-adored and forever-wandering - Lily.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>My Lateral Entry Journey to IIIT Hyderabad</title>
+				<link>https://amkolhe.github.io/docs/personal/my_lateral_entry_journey/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://amkolhe.github.io/docs/personal/my_lateral_entry_journey/</guid>
+				<description>&lt;h2 id=&#34;my-lateral-entry-journey-to-iiit-hyderabad&#34;&gt;My Lateral Entry Journey to IIIT Hyderabad&lt;a class=&#34;anchor&#34; href=&#34;#my-lateral-entry-journey-to-iiit-hyderabad&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;I have penned down the details of applying and getting into IIIT through the lateral entry mode in&#xA;&lt;a href=&#34;https://chasmiccoder.medium.com/my-lateral-entry-journey-iiit-hyderabad-32d2d42b3305&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;&#xA;this blog&#xA;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;While I have tried my best to update it, things like the paper format and syllabus will change with time, so please refer to the&#xA;&lt;a href=&#34;https://ugadmissions.iiit.ac.in/leee/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;&#xA;official website&#xA;&lt;/a&gt;&#xA;for these. Many people have also contributed their experiences, so we have made this&#xA;&lt;a href=&#34;&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;&#xA;github repo (broken link)&#xA;&lt;/a&gt;&#xA;which has more material for it. All the best!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>N-Bonacci Numbers — A Detailed Analysis</title>
+				<link>https://amkolhe.github.io/docs/personal/n-bonacci-numbers/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://amkolhe.github.io/docs/personal/n-bonacci-numbers/</guid>
+				<description>&lt;h2 id=&#34;n-bonacci-numbers--a-detailed-analysis&#34;&gt;N-Bonacci Numbers — A Detailed Analysis&lt;a class=&#34;anchor&#34; href=&#34;#n-bonacci-numbers--a-detailed-analysis&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;The Fibonacci Series is arguably the most popular series out there. The series is defined as follows:&lt;/p&gt;&#xA;&lt;span class=&#34;katex&#34;&gt;&lt;math xmlns=&#34;http://www.w3.org/1998/Math/MathML&#34;&gt;&lt;semantics&gt;&lt;mrow&gt;&lt;mi&gt;F&lt;/mi&gt;&lt;mo stretchy=&#34;false&#34;&gt;(&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo stretchy=&#34;false&#34;&gt;)&lt;/mo&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mrow&gt;&lt;mo fence=&#34;true&#34;&gt;{&lt;/mo&gt;&lt;mtable rowspacing=&#34;0.36em&#34; columnalign=&#34;left left&#34; columnspacing=&#34;1em&#34;&gt;&lt;mtr&gt;&lt;mtd&gt;&lt;mstyle scriptlevel=&#34;0&#34; displaystyle=&#34;false&#34;&gt;&lt;mn&gt;0&lt;/mn&gt;&lt;/mstyle&gt;&lt;/mtd&gt;&lt;mtd&gt;&lt;mstyle scriptlevel=&#34;0&#34; displaystyle=&#34;false&#34;&gt;&lt;mrow&gt;&lt;mtext&gt;if &lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;0&lt;/mn&gt;&lt;mo separator=&#34;true&#34;&gt;,&lt;/mo&gt;&lt;/mrow&gt;&lt;/mstyle&gt;&lt;/mtd&gt;&lt;/mtr&gt;&lt;mtr&gt;&lt;mtd&gt;&lt;mstyle scriptlevel=&#34;0&#34; displaystyle=&#34;false&#34;&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mstyle&gt;&lt;/mtd&gt;&lt;mtd&gt;&lt;mstyle scriptlevel=&#34;0&#34; displaystyle=&#34;false&#34;&gt;&lt;mrow&gt;&lt;mtext&gt;if &lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mo separator=&#34;true&#34;&gt;,&lt;/mo&gt;&lt;/mrow&gt;&lt;/mstyle&gt;&lt;/mtd&gt;&lt;/mtr&gt;&lt;mtr&gt;&lt;mtd&gt;&lt;mstyle scriptlevel=&#34;0&#34; displaystyle=&#34;false&#34;&gt;&lt;mrow&gt;&lt;mi&gt;F&lt;/mi&gt;&lt;mo stretchy=&#34;false&#34;&gt;(&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mo stretchy=&#34;false&#34;&gt;)&lt;/mo&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mi&gt;F&lt;/mi&gt;&lt;mo stretchy=&#34;false&#34;&gt;(&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mo stretchy=&#34;false&#34;&gt;)&lt;/mo&gt;&lt;/mrow&gt;&lt;/mstyle&gt;&lt;/mtd&gt;&lt;mtd&gt;&lt;mstyle scriptlevel=&#34;0&#34; displaystyle=&#34;false&#34;&gt;&lt;mrow&gt;&lt;mtext&gt;if &lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mo separator=&#34;true&#34;&gt;,&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mo separator=&#34;true&#34;&gt;,&lt;/mo&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mo separator=&#34;true&#34;&gt;,&lt;/mo&gt;&lt;mi mathvariant=&#34;normal&#34;&gt;.&lt;/mi&gt;&lt;mi mathvariant=&#34;normal&#34;&gt;.&lt;/mi&gt;&lt;mi mathvariant=&#34;normal&#34;&gt;.&lt;/mi&gt;&lt;/mrow&gt;&lt;/mstyle&gt;&lt;/mtd&gt;&lt;/mtr&gt;&lt;/mtable&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;annotation encoding=&#34;application/x-tex&#34;&gt;&#xA;F(x) =&#xA;\begin{cases}&#xA;0 &amp;amp; \text{if } x = 0, \\&#xA;1 &amp;amp; \text{if } x = 1, \\&#xA;F(x-1) + F(x-2) &amp;amp; \text{if } x = 2,3,4,...&#xA;\end{cases}&#xA;&lt;/annotation&gt;&lt;/semantics&gt;&lt;/math&gt;&lt;/span&gt;&lt;link rel=&#34;stylesheet&#34; href=&#34;https://amkolhe.github.io/katex/katex.min.css&#34; /&gt;&#xA;&lt;p&gt;If you pick the last N numbers and sum them, then you get an N-bonacci series. See&#xA;&lt;a href=&#34;https://chasmiccoder.medium.com/n-bonacci-numbers-a-detailed-analysis-951ad03d9bf2&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;&#xA;this really bad blog&#xA;&lt;/a&gt;&#xA;about it.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

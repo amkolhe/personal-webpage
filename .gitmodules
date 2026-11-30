@@ -1,7 +1,7 @@
 [submodule "amkolhe/themes/hugo-book"]
 	path = amkolhe/themes/hugo-book
 	url = https://github.com/alex-shpak/hugo-book
-[submodule "public"]
-	path = public
-	url = https://github.com/Chasmiccoder/amkolhe.github.io.git
+[submodule "amkolhe/public"]
+	path = amkolhe/public
+	url = https://github.com/Chasmiccoder/chasmiccoder.github.io.git
 	branch = master
