@@ -5,3 +5,7 @@
 	path = amkolhe/public
 	url = https://github.com/Chasmiccoder/chasmiccoder.github.io.git
 	branch = master
+[submodule "public"]
+	path = public
+	url = https://github.com/amkolhe/amkolhe.github.io.git
+	branch = master

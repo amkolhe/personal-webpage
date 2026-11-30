@@ -12,9 +12,10 @@ type: "docs"
     <h4>Hi there! I'm Aryaman 👋</h4>
     <p>Thanks for dropping by. I am currently a final year Master's student at IIIT Hyderabad.
     </p>
-    <p>
+    <!-- <p>
     I am unconditionally interested in quantum computing and (quantum) cryptography.
-    </p>
+    </p> -->
+    I am interested in protecting quantum information from both adversaries and noise.
   </div>
 </div>
 
