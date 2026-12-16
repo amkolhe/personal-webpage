@@ -38,7 +38,7 @@ I have been fortunate to work with, learn from, be inspired by, and argue with t
     <br>Explored quantum error correction with 
     <a href="https://faculty.iiit.ac.in/~lalitha.v/" target="_blank" rel="noopener noreferrer">
       V. Lalitha
-    </a> in IISc Bengaluru (August 2024 - December 2024).
+    </a> in IISc Bengaluru<br>(August 2024 - December 2024).
     <br>Topics: Peeling Decoder for Erasures in Quantum Expander Codes, Bias-Preserving Gates.
   </div>
 </div>
