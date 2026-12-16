@@ -24,11 +24,12 @@ type: "docs"
 <ol>
 <li>
 
-**Techniques for Analysing Device Independent 2-Party Protocols**  
+**How to Analyse Stateful Device Independent Adversaries:**  
+**Improved Coin Flipping and Oblivious Transfer Protocols**    
 Atul Singh Arora, Aryaman Manish Kolhe, Dominik Leichtle, Rishikesh Singh  
-*Upcoming Preprint*  
-[<a href="" target="_blank" rel="noopener noreferrer">
-Coming Soon!
+*Preprint*  
+[<a href="https://arxiv.org/abs/2612.22955" target="_blank" rel="noopener noreferrer">
+arXiv
 </a>]
 </li>
 <li>
