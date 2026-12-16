@@ -10,8 +10,8 @@ type: "docs"
   style="width: 200px; height: auto; border-radius: 5%;" />
   <div>
     <h4>Hi there! I'm Aryaman 👋</h4>
-    <p>Thanks for dropping by. I am currently a final year Master's student at IIIT Hyderabad.
-    </p>
+    <p>Thanks for dropping by. I am currently a final year Master's student at IIIT Hyderabad. 
+    </p>    
     <p>
     I am unconditionally interested in quantum computing and (quantum) cryptography.
     </p>
